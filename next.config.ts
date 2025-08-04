@@ -1,0 +1,19 @@
+import type { NextConfig } from "next";
+import withPWA from "@ducanh2912/next-pwa";
+
+const nextConfig: NextConfig = {
+  reactStrictMode: true,
+  cacheHandlerOnFrontEndNav: true,
+  aggressiveFrontEndNavCaching: true,
+  reloadOnOnline: true,
+  swMinify: true,
+  disable: false,
+  workboxOptions: {
+    disableDevLogs: true,
+  }
+  // هر تنظیم دیگه که خواستی...
+};
+
+export default withPWA({
+  dest: "public",
+})(nextConfig);
